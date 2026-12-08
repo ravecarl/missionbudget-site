@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mission Budget — Budget par enveloppes, 100 % sur votre téléphone</title>
+  <meta name="description" content="Application Android de budget par enveloppes. Gratuite, sans publicité, sans abonnement et 100 % locale : vos chiffres restent sur votre téléphone.">
+  <style>
+    :root{
+      --bg:#eef2f0; --surface:#ffffff; --surface-2:#f6f8f7; --ink:#16201c; --muted:#5a6a63; --line:#d9e1dd;
+      --accent:#0f9a6e; --accent-ink:#ffffff; --accent-soft:#d6f5ea; --accent-strong:#0c7957;
+      --radius:14px;
+    }
+    @media (prefers-color-scheme:dark){
+      :root{
+        --bg:#0f1513; --surface:#171f1c; --surface-2:#1c2522; --ink:#e7eeea; --muted:#94a59d; --line:#2a3632;
+        --accent:#5fbf9f; --accent-ink:#0b1210; --accent-soft:#1d332c; --accent-strong:#5fbf9f;
+        color-scheme:dark;
+      }
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,"Roboto",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+    .wrap{max-width:760px;margin:0 auto;padding:28px 18px 56px}
+    header{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;margin-bottom:18px}
+    .badge{display:inline-block;background:var(--accent-soft);color:var(--accent-strong);font-weight:700;font-size:.85rem;padding:4px 10px;border-radius:999px;margin-bottom:12px}
+    h1{margin:0 0 8px;font-size:1.9rem;line-height:1.2}
+    .lead{margin:0;color:var(--muted);font-size:1.05rem}
+    .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin-bottom:16px}
+    h2{margin:0 0 12px;font-size:1.2rem}
+    ul{margin:0;padding-left:20px}
+    li{margin-bottom:8px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:8px}
+    .pill{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+    .pill b{display:block;margin-bottom:4px}
+    .pill span{color:var(--muted);font-size:.94rem}
+    .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:700;padding:11px 18px;border-radius:10px;margin-top:14px}
+    a{color:var(--accent-strong)}
+    footer{text-align:center;color:var(--muted);font-size:.9rem;margin-top:28px}
+    footer a{margin:0 8px}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <span class="badge">Android · 100 % local · Sans publicité</span>
+      <h1>Mission Budget</h1>
+      <p class="lead">Donnez un rôle clair à chaque franc ou chaque euro, avant de le dépenser. Vos données restent sur votre téléphone — jamais sur un serveur.</p>
+    </header>
+
+    <section class="card">
+      <h2>Le principe des enveloppes, simplement</h2>
+      <div class="grid">
+        <div class="pill">
+          <b>Toujours gratuit</b>
+          <span>Budget, enveloppes, opérations, comptes et cartes, factures à payer, Mon année sur 12 mois, rapports et copies de sauvegarde.</span>
+        </div>
+        <div class="pill">
+          <b>100 % privé</b>
+          <span>Aucun compte à créer, aucune connexion bancaire, aucune publicité, aucun suivi. Tout reste dans votre appareil.</span>
+        </div>
+        <div class="pill">
+          <b>Version Pro sans abonnement</b>
+          <span>Un seul paiement pour débloquer la sauvegarde automatique, les widgets, l’espace Mon activité (indépendants), Pour les impôts (PDF), l’export CSV et le verrouillage.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Aide et contact</h2>
+      <p>Une question, une remarque ou un souci avec l’application ? Écrivez-nous directement :</p>
+      <p><a class="btn" href="mailto:ravecarl+missionbudget@gmail.com">ravecarl+missionbudget@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <p>Mission Budget · Application Android par Carlo Ravedoni</p>
+      <p>
+        <a href="confidentialite.html">Politique de confidentialité</a>
+        ·
+        <a href="mailto:ravecarl+missionbudget@gmail.com">Contact</a>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
